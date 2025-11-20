@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sandip Gharui</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #111, #222);
+        color: #fff;
+        overflow-x: hidden;
+    }
+
+    /* Animated Gradient Background */
+    @keyframes gradientShift {
+        0% { background: linear-gradient(135deg, #111, #222); }
+        50% { background: linear-gradient(135deg, #222, #111); }
+        100% { background: linear-gradient(135deg, #111, #222); }
+    }
+    body {
+        animation: gradientShift 8s infinite alternate;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 650px;
+        margin: auto;
+        text-align: center;
+        padding-top: 40px;
+    }
+
+    /* Floating card animation */
+    @keyframes float {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0); }
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.08);
+        padding: 20px;
+        border-radius: 12px;
+        backdrop-filter: blur(10px);
+        animation: float 4s infinite ease-in-out;
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+    }
+
+    .photo {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #fff;
+        margin-bottom: 15px;
+        animation: float 5s infinite ease-in-out;
+    }
+
+    h1 {
+        font-size: 2rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    p {
+        opacity: 0.9;
+        line-height: 1.5;
+    }
+
+    /* Smooth fade-in animation */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(15px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .fade {
+        animation: fadeIn 1.2s ease forwards;
+    }
+</style>
+</head>
+
+<body>
+    <div class="container fade">
+        <div class="card">
+            <img src="your-photo.jpg" alt="Sandip Photo" class="photo" />
+            <h1>Sandip Gharui</h1>
+            <p>Clinical Research Coordinator | Deep Thinker | Science & Consciousness Explorer</p>
+        </div>
+    </div>
+</body>
+</html>
